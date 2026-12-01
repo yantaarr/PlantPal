@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006924416493",
+    "project_id": "plantapp-59dca",
+    "storage_bucket": "plantapp-59dca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006924416493:android:4bcaf0894ca4ddf07953e4",
+        "android_client_info": {
+          "package_name": "com.example.plant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK3KDRBW80U_TDe2e30it2zemvV1DaN0Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
