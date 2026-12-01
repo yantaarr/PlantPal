@@ -16,6 +16,23 @@ The project combines mobile application development with Firebase backend servic
 - **Firebase Integration** — Use Firebase services for authentication and data management.
 - **Risk Assessment** — Analyze available plant and sensor data to identify potential care issues.
 
+
+## 📱 Screenshots
+
+### Home Screen
+![PlantPal Home](screenshots/home.jpg)
+![PlantPal Home](screenshots/home2.jpg)
+
+### Plant Details
+![Plant Details](screenshots/plant_details.jpg)
+
+### Plant Library
+![Plant Library](screenshots/plant_library.jpg)
+
+### Sensor Monitoring
+![Sensor Monitoring](screenshots/sensor_monitoring.jpg)
+
+
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
